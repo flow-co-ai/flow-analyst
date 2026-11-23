@@ -1,48 +1,64 @@
 {
   "client": "liferun",
   "clientName": "Liferun",
-  "generatedAt": "2026-11-16T21:35:20.513Z",
-  "weekOf": "October 20, 2026 – November 16, 2026",
-  "verdict": "Main campaign is paused and spend has collapsed to near zero, stalling lead flow this period.",
-  "diagnosis": "Only 2 leads generated on $7,221 spend over 28 days, with the primary call campaign sitting in PAUSED status.",
+  "generatedAt": "2026-11-23T23:19:16.812Z",
+  "weekOf": "October 27, 2026 – November 23, 2026",
+  "verdict": "Only 2 leads this period despite $7,221 spent — the paused search campaign is bleeding budget without producing patients.",
+  "diagnosis": "Cost per lead hit $3,610 this period — roughly 90 times the healthcare benchmark — driven by a paused campaign and weak conversion tracking.",
   "signals": [
     {
-      "headline": "Only 2 leads in 28 days",
-      "detail": "Lead volume is critically low. The paused call campaign is the likely cause of the drop-off."
+      "headline": "Only 2 leads from $7,221 spend",
+      "detail": "The campaign produced two leads this period. That is a cost per lead far above anything sustainable for this category."
     },
     {
-      "headline": "Spend totaled $7,221 this period",
-      "detail": "Money is still flowing but producing almost no leads. Cost per lead landed at roughly $3,610."
+      "headline": "Main search campaign is paused",
+      "detail": "The 'BWS - Search Campaign - Calls' is paused while spend continues elsewhere. Calls from search are likely your best lead source."
     },
     {
-      "headline": "9 purchases worth $5,897",
-      "detail": "E-commerce side is working, delivering roughly $5 back for every $1 spent on tracked purchases."
+      "headline": "Only 1 call click this period",
+      "detail": "The Google Business Profile drove a single call. For a phone-driven medical alert business, this is a serious gap."
     },
     {
-      "headline": "220 direction requests, 1 call",
-      "detail": "Google Business Profile drives map interest but almost no phone calls, a weak signal for a life-alert buyer."
+      "headline": "9 purchases returned $5,897 revenue",
+      "detail": "Return on ad spend sits near 0.82. Revenue did not cover media cost this period, before product and fulfillment."
     },
     {
-      "headline": "Click-through rate at 5%",
-      "detail": "Clicks are healthy when ads do run. The problem is volume, not creative or targeting quality."
+      "headline": "234 direction requests, mostly wasted",
+      "detail": "Direction requests are strong but your buyers do not visit a location. This traffic is not matched to intent."
     }
   ],
-  "market_context": "{\"benchmark\":{\"label\":\"BENCHMARK\",\"subheader\":\"Healthcare lead costs sit near $66\",\"body\":\"<cite index=\"7-1\">Healthcare averages $66 per lead on Google Ads from a $5.64 cost per click and 8% conversion rate.</cite> Liferun's $3,610 per lead this period is far above that.\"},\"seasonal\":{\"label\":\"SEASONAL\",\"subheader\":\"Q4 is peak senior-safety buying\",\"body\":\"<cite index=\"11-9\">Fall detection and 24/7 GPS monitoring are now baseline buyer expectations in 2026.</cite> Holiday months typically drive family gift purchases for aging parents, making a paused campaign costly.\"},\"competitor\":{\"label\":\"COMPETITOR\",\"subheader\":\"Category is consolidating fast\",\"body\":\"<cite index=\"15-4\">Medical Guardian acquired MobileHelp to expand senior healthcare with emergency response and remote monitoring technologies.</cite> Larger players are bundling monitoring features Liferun should highlight in ad copy.\"}}",
+  "market_context": {
+    "benchmark": {
+      "label": "Benchmark",
+      "subheader": "Healthcare cost per lead around $40",
+      "body": "Healthcare Google Ads average a $40 cost per lead and 12.4% conversion rate in 2026. Liferun spent $7,221 for 2 leads this period — orders of magnitude off the median."
+    },
+    "seasonal": {
+      "label": "Seasonal",
+      "subheader": "Senior safety peaks in winter",
+      "body": "November through January is peak search season for medical alert devices as families gather for holidays and worry about aging parents. Pausing search right now misses the highest-intent window of the year."
+    },
+    "competitor": {
+      "label": "Competitor",
+      "subheader": "Rivals priced $25–$60 monthly",
+      "body": "Medical Guardian, Bay Alarm, MobileHelp and Life Alert all compete at $25–$60 per month with fall detection add-ons. Price-forward ad copy and transparent fees are table stakes in this category."
+    }
+  },
   "recommendations": [
     {
       "number": "01",
-      "title": "Reactivate the paused call campaign immediately",
-      "detail": "The BWS Search Call Campaign is sitting in PAUSED status. Consider turning it back on before Q4 gift-buying demand fades after December."
+      "title": "Reactivate the paused search campaign before December",
+      "detail": "Consider turning the calls campaign back on this week. Holiday season is peak intent for medical alert buyers. A paused campaign cannot capture it."
     },
     {
       "number": "02",
-      "title": "Shift budget toward the purchase funnel",
-      "detail": "Purchases returned roughly 5x on spend this period. Worth testing more budget into e-commerce ads while lead campaigns are rebuilt."
+      "title": "Fix call tracking on the Business Profile",
+      "detail": "One call click this period suggests tracking or visibility issues. Worth confirming the phone number, hours, and category are correct and the listing is ranking locally."
     },
     {
       "number": "03",
-      "title": "Fix phone tracking on Google Business Profile",
-      "detail": "Only 1 call click against 220 direction requests looks like a tracking gap. Test a dedicated call extension and verify phone conversions fire."
+      "title": "Test a landing page built around pricing",
+      "detail": "Competitors win on transparent monthly fees. Test a page leading with your monthly price and fall detection cost against the current creative to lift the 1.5% conversion rate."
     }
   ]
 }

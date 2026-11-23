@@ -1,64 +1,64 @@
 {
   "client": "billy-doe",
   "clientName": "Billy Doe Meats",
-  "generatedAt": "2026-11-16T21:34:05.027Z",
-  "weekOf": "October 20, 2026 – November 16, 2026",
-  "verdict": "Instagram ads are paying back roughly $5 for every $1 spent heading into Thanksgiving week.",
-  "diagnosis": "$7,159 in Instagram spend drove 693 purchases and $36,875 in revenue this period — strong returns, but checkout drop-off is the next lever.",
+  "generatedAt": "2026-11-23T23:18:04.337Z",
+  "weekOf": "October 27, 2026 – November 23, 2026",
+  "verdict": "Instagram ads delivered $42K in sales on $7.5K spend this period, but conversion rate trails food category norms.",
+  "diagnosis": "You turned 7,362 clicks into 708 purchases — a 9.6% click-to-purchase rate — but cost per purchase sits near $10.56, pressuring margin on perishable goods.",
   "signals": [
     {
-      "headline": "Return on ad spend hit 5.1x",
-      "detail": "$36,875 revenue on $7,159 spend. Well above the 2.7x median for food and beverage brands on Meta."
+      "headline": "Return on ad spend hit 5.7x",
+      "detail": "$42,324 in purchase value on $7,477 spend this period. Strong for food, well above the DTC Meta median of 2.70x."
     },
     {
-      "headline": "789 add-to-carts, only 297 checkouts",
-      "detail": "Roughly 6 in 10 shoppers abandon between cart and checkout. A clear recovery opportunity before Thanksgiving."
+      "headline": "708 purchases vs 199 leads",
+      "detail": "Sales ads are outperforming lead capture. The purchase funnel is healthier than the email list build."
     },
     {
-      "headline": "Cost per purchase around $10",
-      "detail": "693 purchases at $7,159 spend is efficient for a premium meat box. Room to scale spend before returns compress."
+      "headline": "828 add-to-carts, only 310 checkouts",
+      "detail": "Roughly 63% of carts never start checkout this period. Biggest single leak in the funnel."
     },
     {
-      "headline": "Reach of 370,706 this period",
-      "detail": "Frequency at 1.37 means most people saw the ad once. Audience is not fatigued yet."
+      "headline": "Follower growth of 268 in 28 days",
+      "detail": "Organic Instagram added followers at ~10 per day. Steady, but light given 387K paid reach."
     },
     {
-      "headline": "97 new reviews landed this period",
-      "detail": "Google review velocity is strong and supports local trust signals right before the holiday rush."
+      "headline": "97 new Google reviews this period",
+      "detail": "Review velocity is strong and supports local trust. Keep the flywheel going into December."
     }
   ],
   "market_context": {
     "benchmark": {
-      "label": "Benchmark",
-      "subheader": "Food and beverage converts higher than most categories",
-      "body": "Food and beverage ecommerce typically converts at 4.9–6.2%, roughly double the DTC average. Median Meta return on ad spend sits near 2.7x. Billy Doe's 5.1x is well above category norms."
+      "label": "BENCHMARK",
+      "subheader": "Food beats general ecommerce on conversion",
+      "body": "Food and beverage ecommerce converts at 4.9–6.2%, roughly double the 2.5–3% general ecommerce range. Meta cost per click for food runs $0.42–$0.52. Your $1.02 cost per click sits above category norm."
     },
     "seasonal": {
-      "label": "Seasonal",
-      "subheader": "Thanksgiving falls November 26 this year",
-      "body": "Fresh turkey orders peak the Tuesday before Thanksgiving. Alternative mains like duck, ham and lamb see sharp lift as families skip traditional birds. The current Reels caption is aligned with this shift."
+      "label": "SEASONAL",
+      "subheader": "Thanksgiving and holiday roast window",
+      "body": "Your Thanksgiving roast content and bone-in lamb offer are timed well. Holiday meat orders peak the two weeks before Thanksgiving and again mid-December for prime rib and standing roasts."
     },
     "competitor": {
-      "label": "Competitor",
-      "subheader": "Butchers and BBQ shops selling holiday bundles",
-      "body": "Regional butchers and barbecue brands are pushing pre-order holiday packages — whole smoked turkeys, half-turkey kits and multi-meat platters priced $175–$299 — competing directly for the premium holiday table spend."
+      "label": "COMPETITOR",
+      "subheader": "446 online meat brands now active",
+      "body": "The online meat delivery category has 446 active companies as of November 2026, and e-commerce is the fastest-growing meat channel. Subscription boxes and cold-chain shipping are the main competitive wedges."
     }
   },
   "recommendations": [
     {
-      "number": "1",
-      "title": "Fix the cart-to-checkout drop before Thanksgiving week",
-      "detail": "297 checkouts from 789 add-to-carts means 62% abandon. Consider a cart reminder email, guest checkout, and a visible holiday delivery cutoff date."
+      "number": "01",
+      "title": "Fix the cart-to-checkout drop before December",
+      "detail": "Consider testing guest checkout, clearer shipping cost upfront, and a cart abandonment email series. Closing half the 518-cart gap could add ~250 purchases monthly at current rates."
     },
     {
-      "number": "2",
-      "title": "Push more budget into the winning Premium Box ad",
-      "detail": "At 5.1x return and 1.37 frequency, the audience is not saturated. Worth testing a 25–40% budget lift through the Tuesday before Thanksgiving."
+      "number": "02",
+      "title": "Shift budget toward the Premium Subscription Box",
+      "detail": "Subscriptions stabilize revenue against the 4–7% monthly churn typical in food. Worth testing a first-box discount or gift-subscription angle for December holiday buyers."
     },
     {
-      "number": "3",
-      "title": "Launch a retargeting ad for alternative holiday mains",
-      "detail": "The duck, Cornish hen and lamb angle in the current Reel is on-trend. Test a retargeting set aimed at the 789 cart adders who did not buy."
+      "number": "03",
+      "title": "Lean into the Thanksgiving roast content format",
+      "detail": "The cooking-tip Reel style fits what's working seasonally. Test two or three similar short videos on prime rib, ham, and lamb for mid-December buyers."
     }
   ]
 }

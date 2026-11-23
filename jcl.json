@@ -1,48 +1,64 @@
 {
   "client": "jcl",
   "clientName": "Justice Consumer Law",
-  "generatedAt": "2026-11-16T21:35:00.003Z",
-  "weekOf": "October 20, 2026 – November 16, 2026",
-  "verdict": "Paid leads are cheap and plentiful this period, but weak organic presence and static creative cap the upside.",
-  "diagnosis": "Cost per lead sits near $12.92 this period — roughly a tenth of the legal industry benchmark — but Instagram following and intake visibility stay thin.",
+  "generatedAt": "2026-11-23T23:18:54.181Z",
+  "weekOf": "October 27, 2026 – November 23, 2026",
+  "verdict": "Lead volume is strong at 700 this period, but intake visibility is the blind spot holding back case value.",
+  "diagnosis": "Instagram ads delivered 700 leads at roughly $21 each — far below the $131 legal benchmark — yet no pipeline data proves which leads become clients.",
   "signals": [
     {
-      "headline": "669 leads at $12.92 each",
-      "detail": "Paid Instagram generated 669 lead actions this period at an average of $12.92 — well below legal norms."
+      "headline": "700 leads captured this period",
+      "detail": "Meta lead forms produced 700 submissions and 632 pixel-confirmed leads, a healthy volume for a consumer debt practice."
     },
     {
-      "headline": "3,881 landing page views logged",
-      "detail": "Landing page views reached 3,881 against 5,038 link clicks, pointing to a roughly 23% drop-off before the page loads."
+      "headline": "Cost per lead near $21",
+      "detail": "Spend of $14,676 against 700 leads lands well under the $131 legal paid-search benchmark."
     },
     {
-      "headline": "74 new reviews, 4.9 stars",
-      "detail": "Google Business Profile added 74 reviews this period at a 4.9 average. Strong social proof asset going unused in ads."
+      "headline": "312 phone calls from Google profile",
+      "detail": "Local presence drove 312 calls and 90 direction requests, showing steady intent from map and search surfaces."
     },
     {
-      "headline": "Only 47 Instagram followers",
-      "detail": "Organic Instagram sits at 47 followers with 44 profile visits. Paid is doing all the work; organic is invisible."
+      "headline": "74 new reviews, 4.9-star average",
+      "detail": "Reputation grew by 74 reviews this period at a 4.9 rating, reinforcing trust for both ad clickers and searchers."
     },
     {
-      "headline": "296 call clicks from Google",
-      "detail": "Google Business Profile drove 296 call clicks and 79 direction requests. Local presence is converting, not just impressing."
+      "headline": "Zero CRM pipeline data visible",
+      "detail": "No retainer or close data is flowing back, so lead quality and cost per signed case remain unknown."
     }
   ],
-  "market_context": "{\n\"benchmark\": {\n\"label\": \"Benchmark\",\n\"subheader\": \"Your cost per lead is a fraction of category\",\n\"body\": \"<cite index=\"14-5\">WordStream pegs legal Meta ads at $4.10 per click, 10.53% conversion, and $18.17 per lead</cite>. Your $12.92 per lead beats that. <cite index=\"1-4\">Google Ads legal cost per lead runs $131.63</cite>.\"\n},\n\"seasonal\": {\n\"label\": \"Seasonal\",\n\"subheader\": \"Debt stress peaks late Q4\",\n\"body\": \"Consumer debt complaints climb into the holidays as credit card balances rise. Demand for debt-harassment help typically strengthens November through January — a window to lean into, not pull back.\"\n},\n\"competitor\": {\n\"label\": \"Competitor\",\n\"subheader\": \"Video is beating static for law firms\",\n\"body\": \"<cite index=\"17-6,17-7\">Video ads generate 1.94% to 3.0% click-through on Facebook and Instagram; static image ads produce the lowest click-through of any format</cite>. Your winning ad is labeled 'Static.'\"\n}\n}",
+  "market_context": {
+    "benchmark": {
+      "label": "Benchmark",
+      "subheader": "Legal paid lead average sits near $131",
+      "body": "<cite index=\"1-5\">The average cost per lead for legal was $131.63, also the highest of any industry tracked.</cite> Your $21 cost per lead is well inside top-performer territory for consumer practice areas."
+    },
+    "seasonal": {
+      "label": "Seasonal",
+      "subheader": "Debt stress rises into year-end",
+      "body": "Holiday spending and year-end collection pushes typically lift debt-harassment search volume November through January. Expect steady or climbing lead flow if budget holds through December."
+    },
+    "competitor": {
+      "label": "Competitor",
+      "subheader": "Meta lead forms beat landing pages",
+      "body": "<cite index=\"15-2\">Meta's native lead forms pre-fill from the prospect's profile, so completion rates run 2–4× higher than sending traffic to a landing page.</cite> Competitors are leaning hard into video lead ads."
+    }
+  },
   "recommendations": [
     {
       "number": "01",
-      "title": "Test video versions of the winning static ad",
-      "detail": "Consider shooting two 15-second video variants of 'Paid Fees, But No Relief?' Video typically outperforms static in legal. Keep the hook and headline identical for a clean test."
+      "title": "Connect the CRM to measure cost per signed case",
+      "detail": "Lead volume looks great, but without retainer data you cannot tell which ads produce clients. Consider piping case outcomes back into reporting."
     },
     {
       "number": "02",
-      "title": "Push more budget while cost per lead is this low",
-      "detail": "At $12.92 per lead against an $18 category benchmark, there is headroom. Worth exploring a 25–40% budget lift before auction costs catch up."
+      "title": "Test a second video angle beyond the debt-signs hook",
+      "detail": "One ad is carrying the campaign. Worth testing a second kinetic-text video — a client outcome or harassment-scenario hook — to protect against creative fatigue."
     },
     {
       "number": "03",
-      "title": "Feature 4.9-star reviews inside ad creative",
-      "detail": "74 fresh reviews this period are untapped. Test a creative showing the star rating and a short quote. Social proof lifts conversion in legal."
+      "title": "Tighten intake speed on the 700 new leads",
+      "detail": "Industry data consistently shows speed-to-call drives retainer rates. Worth auditing how fast the first call goes out after a form submit."
     }
   ]
 }

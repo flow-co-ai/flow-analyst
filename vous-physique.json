@@ -1,60 +1,60 @@
 {
   "client": "vous-physique",
   "clientName": "Vous Physique",
-  "generatedAt": "2026-11-16T21:35:42.586Z",
-  "weekOf": "October 20, 2026 – November 16, 2026",
-  "verdict": "Spend collapsed to $3.85 on the latest day from a $13.63 daily average — campaign is effectively paused.",
-  "diagnosis": "Total 28-day spend of $2,330 on a single PCOS and postpartum lead campaign, with no visible lead, conversion, or pipeline data to judge efficiency.",
+  "generatedAt": "2026-11-23T23:19:38.479Z",
+  "weekOf": "October 27, 2026 – November 23, 2026",
+  "verdict": "Ad spend is active but blind — no lead tracking means we cannot judge if $2,330 is working.",
+  "diagnosis": "Spent $2,330 this period on one persona campaign, but no lead or conversion data is flowing through to measure results.",
   "signals": [
     {
-      "headline": "Spend dropped 72% to $3.85 latest day",
-      "detail": "Latest-day spend of $3.85 versus $13.63 average signals a budget pullback or delivery issue worth checking today."
+      "headline": "Spent $2,330 across 28 days",
+      "detail": "All budget pushed into one persona campaign targeting PCOS and postpartum audiences on Facebook."
     },
     {
-      "headline": "Single campaign carrying 100% of spend",
-      "detail": "One persona campaign holds the entire $2,330 budget this period, leaving no backup if performance stalls."
+      "headline": "Daily spend collapsed to $3.85",
+      "detail": "Latest daily spend is a fraction of the $13.63 period average, suggesting the campaign is throttling or winding down."
     },
     {
-      "headline": "Zero visibility across 4 channels",
-      "detail": "No organic, local, CRM, or performer data this period. Impossible to judge whether paid leads actually convert."
+      "headline": "346,446 impressions, zero leads tracked",
+      "detail": "Reach is meaningful but no lead or conversion data is reporting back, so efficiency is unknown."
     },
     {
-      "headline": "$2,330 spent, lead volume unknown",
-      "detail": "Without lead counts, cost per lead cannot be calculated or compared to the $18–$35 fitness benchmark."
+      "headline": "Zero signal from 4 other channels",
+      "detail": "Google Business Profile, organic social, CRM pipeline, and top performers all returned no data this period."
     }
   ],
   "market_context": {
     "benchmark": {
-      "label": "BENCHMARK",
-      "subheader": "Fitness Facebook leads run $18–$35",
-      "body": "Fitness studios on Meta average $18–$35 per lead, with optimized campaigns hitting $15–$22. Boutique and personal training sit higher at $32–$52. Fitness converts at 14.29% on Meta — the highest of any industry."
+      "label": "Benchmark",
+      "subheader": "Fitness leads run $17–$30 on Facebook",
+      "body": "Fitness studio cost per lead on Facebook sits around <cite index=\"9-6\">$29.70 on average</cite>. <cite index=\"2-11\">Boutique studios typically land between $17 and $25</cite>. Without lead tracking, your campaign cannot be measured against this."
     },
     "seasonal": {
-      "label": "SEASONAL",
-      "subheader": "November is pre-resolution ramp",
-      "body": "November is when committed prospects start planning January goals. Black Friday and year-end transformation offers drive sign-ups. Lead costs rise sharply into January, so locking in leads now is cheaper than waiting."
+      "label": "Seasonal",
+      "subheader": "November lead costs climb before January surge",
+      "body": "<cite index=\"10-7\">A gym spending $3,000 monthly in October can generate leads that cost $5,000-6,000 in January</cite>. Locking in creative now pays off before the New Year resolution rush."
     },
     "competitor": {
-      "label": "COMPETITOR",
-      "subheader": "Studios lean into community and video",
-      "body": "Boutique studios are winning with short-form video, referrals, and value-led trial offers over discounts. Cancellations at studios fell 6% versus big-box gyms. Member-filmed content outperforms polished studio production on lead cost."
+      "label": "Category",
+      "subheader": "Studios leaning into strength and recovery",
+      "body": "<cite index=\"11-1\">Boutique studios are integrating structured strength formats alongside Pilates, yoga, barre, and conditioning</cite>. <cite index=\"14-13\">Personalized journeys and community building drive the strongest retention</cite>."
     }
   },
   "recommendations": [
     {
-      "number": "01",
-      "title": "Check why latest-day spend dropped to $3.85",
-      "detail": "Confirm whether the pullback is intentional, budget-capped, or a delivery issue. A paused campaign heading into Black Friday forfeits the cheapest leads of the quarter."
+      "number": "1",
+      "title": "Fix lead tracking before spending another dollar",
+      "detail": "Confirm the Facebook lead form fires into your CRM. Without this, you cannot tell if $2,330 brought in 10 leads or 100."
     },
     {
-      "number": "02",
-      "title": "Connect lead and CRM data before scaling further",
-      "detail": "Without lead counts and trial-to-member rates, spend decisions are blind. Worth wiring up form submissions and pipeline stages this week to measure cost per lead against the $18–$35 benchmark."
+      "number": "2",
+      "title": "Investigate why daily spend dropped to $3.85",
+      "detail": "Latest day is 72% below period average. Check for budget caps, disapprovals, or audience fatigue in the PCOS and postpartum campaign."
     },
     {
-      "number": "03",
-      "title": "Test a Black Friday trial offer for PCOS and postpartum audience",
-      "detail": "Consider a value-led intro pack (not a discount) timed for late November. Short-form member video outperforms polished creative on lead cost for boutique studios."
+      "number": "3",
+      "title": "Test a second creative angle before January",
+      "detail": "Consider adding a strength or recovery angle alongside the persona campaign. Fitness costs rise sharply after New Year, so test now."
     }
   ]
 }

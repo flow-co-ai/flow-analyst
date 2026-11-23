@@ -1,64 +1,48 @@
 {
   "client": "hvac",
   "clientName": "HVAC",
-  "generatedAt": "2026-11-16T21:34:32.010Z",
-  "weekOf": "October 20, 2026 – November 16, 2026",
-  "verdict": "Instagram leads are costing roughly 2.6x the home services benchmark, but your 5-star profile is doing the heavy lifting.",
-  "diagnosis": "You spent $13,059 on Instagram for 117 leads this period — about $112 each, versus a $43 benchmark for home services on Meta.",
+  "generatedAt": "2026-11-23T23:18:29.463Z",
+  "weekOf": "October 27, 2026 – November 23, 2026",
+  "verdict": "Lead volume is strong this period, but your Instagram cost per lead runs more than double the industry benchmark.",
+  "diagnosis": "You spent $13,270 for 123 Instagram leads this period — about $108 each, versus a $43 benchmark for home services on Meta.",
   "signals": [
     {
-      "headline": "117 paid leads at $112 each",
-      "detail": "Cost per lead is roughly 2.6x the Meta home services benchmark. Furnace install campaign is leaking budget."
+      "headline": "123 Instagram leads at $108 each",
+      "detail": "Volume is healthy for heating season, but cost per lead sits well above where it should be for furnace campaigns."
     },
     {
-      "headline": "5-star rating across 344 reviews",
-      "detail": "Review volume and perfect rating are your strongest asset. This directly protects Google Business Profile visibility."
+      "headline": "108 calls from Google profile",
+      "detail": "Your free Google listing drove direct phone calls this period — the highest-intent channel you have, and it costs nothing."
     },
     {
-      "headline": "99 calls, 260 direction requests",
-      "detail": "Google Business Profile is driving real phone and foot traffic. Free channel outperforming paid on intent."
+      "headline": "272 direction requests this period",
+      "detail": "People are actively trying to find your Crestwood location. Local search demand is working for you."
     },
     {
-      "headline": "2,803 mobile search impressions on profile",
-      "detail": "Homeowners are finding you on phones when searching locally. This is the heating-season demand window opening."
+      "headline": "5-star average across 452 reviews",
+      "detail": "Your reputation is a real asset. This is the single biggest reason local searchers pick you over a competitor."
     },
     {
-      "headline": "Instagram followers flat at 185",
-      "detail": "Organic social is not compounding. 196 posts produced only 22 new followers and 38 profile visits."
+      "headline": "70 website form submissions logged",
+      "detail": "The website is converting on its own. Worth checking which pages drive the forms before shifting more budget."
     }
   ],
-  "market_context": {
-    "benchmark": {
-      "label": "Benchmark",
-      "subheader": "Meta home services: $43 per lead",
-      "body": "WordStream's 2026 data puts Meta leads in home and home improvement at $42.95 with a 5.32% conversion rate. Your $112 cost per lead sits well above that range."
-    },
-    "seasonal": {
-      "label": "Seasonal",
-      "subheader": "Furnace demand peaks now through January",
-      "body": "Heating searches spike in the first cold weeks. Homeowners delay replacement until failure, then book fast. Emergency search clicks run $20–$55 in this window."
-    },
-    "competitor": {
-      "label": "Competitor",
-      "subheader": "Rivals shifting to Local Services Ads",
-      "body": "HVAC contractors are moving budget to Google Local Services Ads at roughly $51 per lead with a 44% booking rate. You are not currently visible in that channel."
-    }
-  },
+  "market_context": "{\n\"benchmark\": {\n\"label\": \"Benchmark\",\n\"subheader\": \"Meta lead cost roughly $43 for home services\",\n\"body\": \"<cite index=\"7-10\">Home & Home Improvement Facebook cost per lead averages $42.95</cite> in 2026 benchmark data. Your $108 Instagram cost per lead is about 2.5x that benchmark.\"\n},\n\"seasonal\": {\n\"label\": \"Season\",\n\"subheader\": \"November sits inside peak heating demand\",\n\"body\": \"<cite index=\"13-2,13-3\">Heating peak runs roughly November through February, driven by no-heat urgency</cite>. Furnace replacement and emergency repair searches are at their highest right now.\"\n},\n\"competitor\": {\n\"label\": \"Category\",\n\"subheader\": \"Google Local Services Ads beat Meta on cost\",\n\"body\": \"<cite index=\"4-3\">HVAC Local Services Ads average $51 per lead</cite> nationally. That is less than half what you're paying on Instagram, and the leads are higher intent.\"\n}\n}",
   "recommendations": [
     {
       "number": "01",
-      "title": "Test Google Local Services Ads for heating calls",
-      "detail": "Benchmarks show $51 per lead and 44% booking rate for HVAC. Your 5-star rating and 344 reviews qualify you for strong placement immediately."
+      "title": "Test Google Local Services Ads alongside Instagram",
+      "detail": "Consider shifting a portion of the Instagram budget to Google Local Services Ads. Benchmarks suggest roughly $51 per lead versus your current $108, with pay-per-lead pricing."
     },
     {
       "number": "02",
-      "title": "Rework the Instagram furnace form or pause it",
-      "detail": "At $112 per lead you are paying nearly triple benchmark. Consider tighter Crestwood geo-targeting, a video creative test, or shifting budget to search."
+      "title": "Tighten the Instagram furnace creative and audience",
+      "detail": "Before adding spend, test a no-heat urgency angle and tighter Crestwood-area targeting. Peak heating demand is here — the creative should match the moment."
     },
     {
       "number": "03",
-      "title": "Push every job to request a Google review",
-      "detail": "Reviews drive the Business Profile traffic that generated 99 calls and 260 direction requests this period. Worth protecting and growing during peak season."
+      "title": "Push for reviews from this period's 70 form leads",
+      "detail": "You have a 5-star average across 452 reviews. A simple follow-up text after each job keeps that moat growing through winter."
     }
   ]
 }
