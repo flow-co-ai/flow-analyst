@@ -1,64 +1,64 @@
 {
   "client": "jcl",
   "clientName": "Justice Consumer Law",
-  "generatedAt": "2026-11-23T23:18:54.181Z",
-  "weekOf": "October 27, 2026 – November 23, 2026",
-  "verdict": "Lead volume is strong at 700 this period, but intake visibility is the blind spot holding back case value.",
-  "diagnosis": "Instagram ads delivered 700 leads at roughly $21 each — far below the $131 legal benchmark — yet no pipeline data proves which leads become clients.",
+  "generatedAt": "2026-12-01T00:54:56.163Z",
+  "weekOf": "November 4, 2026 – December 1, 2026",
+  "verdict": "Lead volume is strong at roughly $20 per lead, but you have no view into which leads become clients.",
+  "diagnosis": "Instagram ads delivered 746 leads this period at about $20.50 each — below the legal Meta benchmark — yet pipeline data is missing.",
   "signals": [
     {
-      "headline": "700 leads captured this period",
-      "detail": "Meta lead forms produced 700 submissions and 632 pixel-confirmed leads, a healthy volume for a consumer debt practice."
+      "headline": "746 leads at $20.50 each",
+      "detail": "Spend of $15,307 produced 746 form leads this period. Cost per lead sits under the $21 Meta legal benchmark."
     },
     {
-      "headline": "Cost per lead near $21",
-      "detail": "Spend of $14,676 against 700 leads lands well under the $131 legal paid-search benchmark."
+      "headline": "4,248 landing page views, $3.84 each",
+      "detail": "Traffic quality looks healthy. The gap between page views and leads suggests the form itself is doing most of the filtering."
     },
     {
-      "headline": "312 phone calls from Google profile",
-      "detail": "Local presence drove 312 calls and 90 direction requests, showing steady intent from map and search surfaces."
+      "headline": "327 phone calls from Google profile",
+      "detail": "Local presence is pulling its weight. Calls plus 111 direction requests show steady Orland Park demand this period."
     },
     {
-      "headline": "74 new reviews, 4.9-star average",
-      "detail": "Reputation grew by 74 reviews this period at a 4.9 rating, reinforcing trust for both ad clickers and searchers."
+      "headline": "85 new reviews, 4.9 star average",
+      "detail": "Review velocity is excellent and ratings are near perfect. This is a real competitive moat in consumer law."
     },
     {
-      "headline": "Zero CRM pipeline data visible",
-      "detail": "No retainer or close data is flowing back, so lead quality and cost per signed case remain unknown."
+      "headline": "Zero pipeline data this period",
+      "detail": "No CRM numbers came through. Without lead-to-client conversion, true cost per signed case is unknown."
     }
   ],
   "market_context": {
     "benchmark": {
       "label": "Benchmark",
-      "subheader": "Legal paid lead average sits near $131",
-      "body": "<cite index=\"1-5\">The average cost per lead for legal was $131.63, also the highest of any industry tracked.</cite> Your $21 cost per lead is well inside top-performer territory for consumer practice areas."
+      "subheader": "Meta legal cost per lead near $21",
+      "body": "Facebook and Instagram ads for law firms run roughly $21 per lead in 2026, with conversion rates near 10%. Your $20.50 result lands right on target for the channel."
     },
     "seasonal": {
       "label": "Seasonal",
-      "subheader": "Debt stress rises into year-end",
-      "body": "Holiday spending and year-end collection pushes typically lift debt-harassment search volume November through January. Expect steady or climbing lead flow if budget holds through December."
+      "subheader": "Debt stress peaks late Q4",
+      "body": "November and December bring holiday spending and year-end collection pushes. Consumer debt inquiries typically climb through December, making the current flight well-timed for debt harassment messaging."
     },
     "competitor": {
       "label": "Competitor",
-      "subheader": "Meta lead forms beat landing pages",
-      "body": "<cite index=\"15-2\">Meta's native lead forms pre-fill from the prospect's profile, so completion rates run 2–4× higher than sending traffic to a landing page.</cite> Competitors are leaning hard into video lead ads."
+      "subheader": "Video beats static for legal leads",
+      "body": "Legal video ads on Meta produce click-through rates of 1.94% to 3%, well above static formats. Your kinetic text video approach matches what is working category-wide right now."
     }
   },
   "recommendations": [
     {
       "number": "01",
-      "title": "Connect the CRM to measure cost per signed case",
-      "detail": "Lead volume looks great, but without retainer data you cannot tell which ads produce clients. Consider piping case outcomes back into reporting."
+      "title": "Connect the intake system to close the reporting gap",
+      "detail": "Consider wiring your CRM into reporting so lead-to-client conversion is visible. Legal firms average 14% — without this number, you cannot judge true ad value."
     },
     {
       "number": "02",
-      "title": "Test a second video angle beyond the debt-signs hook",
-      "detail": "One ad is carrying the campaign. Worth testing a second kinetic-text video — a client outcome or harassment-scenario hook — to protect against creative fatigue."
+      "title": "Test a qualifying question on the lead form",
+      "detail": "Worth exploring one filter question (debt amount, state) to raise lead quality. Volume may dip but signed-case rate typically improves meaningfully."
     },
     {
       "number": "03",
-      "title": "Tighten intake speed on the 700 new leads",
-      "detail": "Industry data consistently shows speed-to-call drives retainer rates. Worth auditing how fast the first call goes out after a form submit."
+      "title": "Push review request cadence while momentum is high",
+      "detail": "85 reviews this period at 4.9 stars is a real asset. Consider a simple post-call text ask to keep velocity through Q1."
     }
   ]
 }

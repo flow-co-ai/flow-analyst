@@ -1,48 +1,64 @@
 {
   "client": "hvac",
   "clientName": "HVAC",
-  "generatedAt": "2026-11-23T23:18:29.463Z",
-  "weekOf": "October 27, 2026 – November 23, 2026",
-  "verdict": "Lead volume is strong this period, but your Instagram cost per lead runs more than double the industry benchmark.",
-  "diagnosis": "You spent $13,270 for 123 Instagram leads this period — about $108 each, versus a $43 benchmark for home services on Meta.",
+  "generatedAt": "2026-12-01T00:54:30.167Z",
+  "weekOf": "November 4, 2026 – December 1, 2026",
+  "verdict": "Lead cost of $110 sits in line with industry, but Instagram engagement and call volume are thin.",
+  "diagnosis": "You spent $14,089 and generated 128 leads this period at $110 each, close to the $104 blended Google Ads benchmark for heating and cooling.",
   "signals": [
     {
-      "headline": "123 Instagram leads at $108 each",
-      "detail": "Volume is healthy for heating season, but cost per lead sits well above where it should be for furnace campaigns."
+      "headline": "128 leads at $110 each",
+      "detail": "Cost per lead lands near industry norms for paid search. Volume is steady for a 28-day heating push."
     },
     {
-      "headline": "108 calls from Google profile",
-      "detail": "Your free Google listing drove direct phone calls this period — the highest-intent channel you have, and it costs nothing."
+      "headline": "9 new 5-star reviews added",
+      "detail": "Review flow is healthy and the 5.0 average holds across 453 total reviews. This directly lifts map pack rankings."
     },
     {
-      "headline": "272 direction requests this period",
-      "detail": "People are actively trying to find your Crestwood location. Local search demand is working for you."
+      "headline": "Only 120 call clicks this period",
+      "detail": "Google Business Profile drove about 4 calls per day. Low for a heating contractor during peak furnace season."
     },
     {
-      "headline": "5-star average across 452 reviews",
-      "detail": "Your reputation is a real asset. This is the single biggest reason local searchers pick you over a competitor."
+      "headline": "Instagram click rate at 0.04%",
+      "detail": "Engagement on the Black Friday video campaign is weak. Creative or audience targeting is not landing with local homeowners."
     },
     {
-      "headline": "70 website form submissions logged",
-      "detail": "The website is converting on its own. Worth checking which pages drive the forms before shifting more budget."
+      "headline": "305 direction requests logged",
+      "detail": "Map-driven interest is solid and suggests the profile is surfacing well in local searches around Burr Ridge."
     }
   ],
-  "market_context": "{\n\"benchmark\": {\n\"label\": \"Benchmark\",\n\"subheader\": \"Meta lead cost roughly $43 for home services\",\n\"body\": \"<cite index=\"7-10\">Home & Home Improvement Facebook cost per lead averages $42.95</cite> in 2026 benchmark data. Your $108 Instagram cost per lead is about 2.5x that benchmark.\"\n},\n\"seasonal\": {\n\"label\": \"Season\",\n\"subheader\": \"November sits inside peak heating demand\",\n\"body\": \"<cite index=\"13-2,13-3\">Heating peak runs roughly November through February, driven by no-heat urgency</cite>. Furnace replacement and emergency repair searches are at their highest right now.\"\n},\n\"competitor\": {\n\"label\": \"Category\",\n\"subheader\": \"Google Local Services Ads beat Meta on cost\",\n\"body\": \"<cite index=\"4-3\">HVAC Local Services Ads average $51 per lead</cite> nationally. That is less than half what you're paying on Instagram, and the leads are higher intent.\"\n}\n}",
+  "market_context": {
+    "benchmark": {
+      "label": "BENCHMARK",
+      "subheader": "Heating lead costs this winter",
+      "body": "Blended Google Ads cost per lead for heating and cooling averages <cite index=\"4-1,4-2\">$104, with branded search at $34 and non-branded at $149</cite>. Your $110 is on target."
+    },
+    "seasonal": {
+      "label": "SEASONAL",
+      "subheader": "Furnace repair season is live",
+      "body": "<cite index=\"9-8\">Heating repair leads average $144 with a 38% booking rate</cite>, with winter no-heat spikes driving demand. November is prime for furnace replacement offers."
+    },
+    "competitor": {
+      "label": "COMPETITOR",
+      "subheader": "Rivals leaning into Local Services Ads",
+      "body": "<cite index=\"20-8\">Local Services Ads for heating and cooling average $51 per lead</cite>, roughly half what you're paying. Competitors using them get Google-guaranteed placement above search."
+    }
+  },
   "recommendations": [
     {
       "number": "01",
-      "title": "Test Google Local Services Ads alongside Instagram",
-      "detail": "Consider shifting a portion of the Instagram budget to Google Local Services Ads. Benchmarks suggest roughly $51 per lead versus your current $108, with pay-per-lead pricing."
+      "title": "Test Google Local Services Ads for heating calls",
+      "detail": "Competitors pay around $51 per lead through this channel versus your $110. Worth exploring to cut lead cost and lock in the Google Guaranteed badge."
     },
     {
       "number": "02",
-      "title": "Tighten the Instagram furnace creative and audience",
-      "detail": "Before adding spend, test a no-heat urgency angle and tighter Crestwood-area targeting. Peak heating demand is here — the creative should match the moment."
+      "title": "Rework the Instagram Black Friday creative",
+      "detail": "Click rate at 0.04% signals the video is not landing. Consider testing a shorter hook, a clear price anchor, or a local testimonial."
     },
     {
       "number": "03",
-      "title": "Push for reviews from this period's 70 form leads",
-      "detail": "You have a 5-star average across 452 reviews. A simple follow-up text after each job keeps that moat growing through winter."
+      "title": "Push a December furnace tune-up post weekly",
+      "detail": "You added 9 five-star reviews but only 120 call clicks. A weekly Google Business Profile post with a seasonal offer could lift call volume."
     }
   ]
 }

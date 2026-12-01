@@ -1,60 +1,44 @@
 {
   "client": "vous-physique",
   "clientName": "Vous Physique",
-  "generatedAt": "2026-11-23T23:19:38.479Z",
-  "weekOf": "October 27, 2026 – November 23, 2026",
-  "verdict": "Ad spend is active but blind — no lead tracking means we cannot judge if $2,330 is working.",
-  "diagnosis": "Spent $2,330 this period on one persona campaign, but no lead or conversion data is flowing through to measure results.",
+  "generatedAt": "2026-12-01T00:55:46.673Z",
+  "weekOf": "November 4, 2026 – December 1, 2026",
+  "verdict": "Spend collapsed to $3.85 on the latest day after averaging $13.63 — the campaign is nearly dark heading into peak season.",
+  "diagnosis": "Total 28-day spend of $2,330 on the PCOS and Postpartum campaign is trending to zero, with no lead or conversion data available to judge efficiency.",
   "signals": [
     {
-      "headline": "Spent $2,330 across 28 days",
-      "detail": "All budget pushed into one persona campaign targeting PCOS and postpartum audiences on Facebook."
+      "headline": "Spend dropped 72% to $3.85 daily",
+      "detail": "Latest day spend is $3.85 versus the 28-day average of $13.63. The account is effectively pausing itself."
     },
     {
-      "headline": "Daily spend collapsed to $3.85",
-      "detail": "Latest daily spend is a fraction of the $13.63 period average, suggesting the campaign is throttling or winding down."
+      "headline": "$2,330 spent across 28 days",
+      "detail": "All budget sits inside one persona campaign. No diversification, no backup if this audience fatigues."
     },
     {
-      "headline": "346,446 impressions, zero leads tracked",
-      "detail": "Reach is meaningful but no lead or conversion data is reporting back, so efficiency is unknown."
+      "headline": "Zero lead or revenue data visible",
+      "detail": "Without conversion tracking or CRM data, we cannot calculate cost per lead or judge whether this spend is working."
     },
     {
-      "headline": "Zero signal from 4 other channels",
-      "detail": "Google Business Profile, organic social, CRM pipeline, and top performers all returned no data this period."
+      "headline": "One campaign carries 100% of spend",
+      "detail": "The PCOS and Postpartum Persona campaign is the only active line item. Single point of failure."
     }
   ],
-  "market_context": {
-    "benchmark": {
-      "label": "Benchmark",
-      "subheader": "Fitness leads run $17–$30 on Facebook",
-      "body": "Fitness studio cost per lead on Facebook sits around <cite index=\"9-6\">$29.70 on average</cite>. <cite index=\"2-11\">Boutique studios typically land between $17 and $25</cite>. Without lead tracking, your campaign cannot be measured against this."
-    },
-    "seasonal": {
-      "label": "Seasonal",
-      "subheader": "November lead costs climb before January surge",
-      "body": "<cite index=\"10-7\">A gym spending $3,000 monthly in October can generate leads that cost $5,000-6,000 in January</cite>. Locking in creative now pays off before the New Year resolution rush."
-    },
-    "competitor": {
-      "label": "Category",
-      "subheader": "Studios leaning into strength and recovery",
-      "body": "<cite index=\"11-1\">Boutique studios are integrating structured strength formats alongside Pilates, yoga, barre, and conditioning</cite>. <cite index=\"14-13\">Personalized journeys and community building drive the strongest retention</cite>."
-    }
-  },
+  "market_context": "{\"benchmark\": {\"label\": \"Benchmark\", \"subheader\": \"Boutique studio leads run $15 to $30\", \"body\": \"<cite index=\"3-5\">Yoga and Pilates studio leads average around $24 on Meta with an intro offer.</cite> <cite index=\"4-3\">Premium studios should target $15 to $30 per lead.</cite> Without lead data, we cannot place Vous Physique on this scale.\"}, \"seasonal\": {\"label\": \"Seasonal\", \"subheader\": \"New Year rush starts now\", \"body\": \"<cite index=\"16-3\">The industry's busiest season is December through March, fueled by New Year's resolutions.</cite> <cite index=\"19-1,19-2\">Pre-New Year campaigns should start in early December.</cite> Cutting spend now forfeits the strongest demand window.\"}, \"competitor\": {\"label\": \"Competitor\", \"subheader\": \"Studios lean on referrals and local video\", \"body\": \"<cite index=\"12-6,12-7\">Referred members retain 25-30% longer and convert at roughly 30%.</cite> <cite index=\"14-2,14-3\">Hyperlocal micro-influencers outperform national names for studio signups.</cite> Boutique rivals are stacking organic channels alongside paid.\"}}",
   "recommendations": [
     {
-      "number": "1",
-      "title": "Fix lead tracking before spending another dollar",
-      "detail": "Confirm the Facebook lead form fires into your CRM. Without this, you cannot tell if $2,330 brought in 10 leads or 100."
+      "number": "01",
+      "title": "Restore daily spend before New Year demand peaks",
+      "detail": "Consider returning to the $13 daily average or higher through January. December start is standard practice for capturing resolution traffic before competitors bid it up."
     },
     {
-      "number": "2",
-      "title": "Investigate why daily spend dropped to $3.85",
-      "detail": "Latest day is 72% below period average. Check for budget caps, disapprovals, or audience fatigue in the PCOS and postpartum campaign."
+      "number": "02",
+      "title": "Install lead and conversion tracking this week",
+      "detail": "Without cost per lead data, every decision is a guess. Worth confirming the Meta pixel, lead form events, and CRM sync are all firing."
     },
     {
-      "number": "3",
-      "title": "Test a second creative angle before January",
-      "detail": "Consider adding a strength or recovery angle alongside the persona campaign. Fitness costs rise sharply after New Year, so test now."
+      "number": "03",
+      "title": "Test a second campaign alongside the persona angle",
+      "detail": "One campaign is fragile. Consider testing a general intro-offer campaign or a referral-driven creative so results do not hinge on a single audience."
     }
   ]
 }

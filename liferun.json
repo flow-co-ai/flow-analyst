@@ -1,64 +1,48 @@
 {
   "client": "liferun",
   "clientName": "Liferun",
-  "generatedAt": "2026-11-23T23:19:16.812Z",
-  "weekOf": "October 27, 2026 – November 23, 2026",
-  "verdict": "Only 2 leads this period despite $7,221 spent — the paused search campaign is bleeding budget without producing patients.",
-  "diagnosis": "Cost per lead hit $3,610 this period — roughly 90 times the healthcare benchmark — driven by a paused campaign and weak conversion tracking.",
+  "generatedAt": "2026-12-01T00:55:26.062Z",
+  "weekOf": "November 4, 2026 – December 1, 2026",
+  "verdict": "Spend is running with almost no leads to show for it; the main search campaign is paused.",
+  "diagnosis": "$7,221 spent this period produced only 2 leads — roughly $3,610 per lead, far above the $56–$66 healthcare norm.",
   "signals": [
     {
       "headline": "Only 2 leads from $7,221 spend",
-      "detail": "The campaign produced two leads this period. That is a cost per lead far above anything sustainable for this category."
+      "detail": "Lead volume is near zero this period. Tracking may be broken, or the funnel is not converting clicks into form fills or calls."
     },
     {
       "headline": "Main search campaign is paused",
-      "detail": "The 'BWS - Search Campaign - Calls' is paused while spend continues elsewhere. Calls from search are likely your best lead source."
-    },
-    {
-      "headline": "Only 1 call click this period",
-      "detail": "The Google Business Profile drove a single call. For a phone-driven medical alert business, this is a serious gap."
+      "detail": "The 'BWS - Search Campaign - Calls' campaign shows PAUSED status. No active search presence explains the collapse in lead flow."
     },
     {
       "headline": "9 purchases returned $5,897 revenue",
-      "detail": "Return on ad spend sits near 0.82. Revenue did not cover media cost this period, before product and fulfillment."
+      "detail": "Return on ad spend sits near $0.82 per dollar — the account is losing money on tracked sales this period."
     },
     {
-      "headline": "234 direction requests, mostly wasted",
-      "detail": "Direction requests are strong but your buyers do not visit a location. This traffic is not matched to intent."
+      "headline": "247 direction requests, just 1 call",
+      "detail": "The Google Business Profile drives foot-traffic intent but almost no phone calls. Call tracking or the listing's call button needs review."
+    },
+    {
+      "headline": "4,653 clicks at $1.55 per click",
+      "detail": "Traffic is cheap and plentiful. The problem is conversion, not click cost — leads are not being captured downstream."
     }
   ],
-  "market_context": {
-    "benchmark": {
-      "label": "Benchmark",
-      "subheader": "Healthcare cost per lead around $40",
-      "body": "Healthcare Google Ads average a $40 cost per lead and 12.4% conversion rate in 2026. Liferun spent $7,221 for 2 leads this period — orders of magnitude off the median."
-    },
-    "seasonal": {
-      "label": "Seasonal",
-      "subheader": "Senior safety peaks in winter",
-      "body": "November through January is peak search season for medical alert devices as families gather for holidays and worry about aging parents. Pausing search right now misses the highest-intent window of the year."
-    },
-    "competitor": {
-      "label": "Competitor",
-      "subheader": "Rivals priced $25–$60 monthly",
-      "body": "Medical Guardian, Bay Alarm, MobileHelp and Life Alert all compete at $25–$60 per month with fall detection add-ons. Price-forward ad copy and transparent fees are table stakes in this category."
-    }
-  },
+  "market_context": "{\"benchmark\": {\"label\": \"Benchmark\", \"subheader\": \"Healthcare leads should cost $56–$66\", \"body\": \"<cite index=\"1-4\">Physicians and surgeons see an average cost per lead of $56.83</cite> and <cite index=\"4-10\">healthcare averages $66.02 per lead at an 8.09% conversion rate</cite>. Liferun's $3,610 per lead is roughly 50x the norm.\"}, \"seasonal\": {\"label\": \"Seasonal\", \"subheader\": \"Holiday gifting lifts medical alert demand\", \"body\": \"Competitors are running active promotions right now — <cite index=\"26-2\">Black Friday and holiday offers appear across top medical alert brands</cite>. Families buying for aging parents peak in November and December.\"}, \"competitor\": {\"label\": \"Competitor\", \"subheader\": \"Category is growing double digits\", \"body\": \"<cite index=\"20-4,20-5\">The U.S. medical alert market grew to $3.23 billion in 2026 and is expanding at 11.6% annually</cite>. Rivals like LifeStation and Medical Guardian are advertising fall detection and GPS as standard.\"}}",
   "recommendations": [
     {
       "number": "01",
-      "title": "Reactivate the paused search campaign before December",
-      "detail": "Consider turning the calls campaign back on this week. Holiday season is peak intent for medical alert buyers. A paused campaign cannot capture it."
+      "title": "Reactivate the paused search campaign this week",
+      "detail": "The main calls campaign is off. Consider relaunching with a small daily cap to re-test performance before holiday demand peaks."
     },
     {
       "number": "02",
-      "title": "Fix call tracking on the Business Profile",
-      "detail": "One call click this period suggests tracking or visibility issues. Worth confirming the phone number, hours, and category are correct and the listing is ranking locally."
+      "title": "Audit lead tracking end to end",
+      "detail": "2 leads on 4,653 clicks suggests broken tracking or a broken form. Test the phone number, form submit, and pixel firing before adding budget."
     },
     {
       "number": "03",
-      "title": "Test a landing page built around pricing",
-      "detail": "Competitors win on transparent monthly fees. Test a page leading with your monthly price and fall detection cost against the current creative to lift the 1.5% conversion rate."
+      "title": "Test a fall detection and GPS offer",
+      "detail": "Competitors are winning on these features. Worth testing ad copy and a landing page built around fall detection plus a holiday promo."
     }
   ]
 }
