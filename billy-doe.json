@@ -1,64 +1,64 @@
 {
   "client": "billy-doe",
   "clientName": "Billy Doe Meats",
-  "generatedAt": "2026-12-01T00:54:05.130Z",
-  "weekOf": "November 4, 2026 – December 1, 2026",
-  "verdict": "Thanksgiving campaign drove $44.7K in sales on $8.1K spend, but it is now paused heading into Christmas demand.",
-  "diagnosis": "The paused Instagram campaign returned roughly $5.49 for every $1 spent, yet ad delivery has dropped to zero while holiday meat buying peaks.",
+  "generatedAt": "2026-12-08T01:09:50.786Z",
+  "weekOf": "November 11, 2026 – December 8, 2026",
+  "verdict": "Paid sales are working but the Google review score collapsed to 1.32 stars this period — fix trust before scaling spend.",
+  "diagnosis": "Instagram ads returned roughly $5.34 per dollar spent ($45,050 from $8,426), yet a 1.32 average review rating is now undermining every click you buy.",
   "signals": [
     {
-      "headline": "Thanksgiving campaign delivered $44,700 in sales",
-      "detail": "The Instagram effort generated 724 purchases on $8,143 spend this period. Strong return, but the campaign is currently paused."
+      "headline": "Return on ad spend hit 5.3x",
+      "detail": "Instagram drove $45,050 in purchases on $8,426 spend. Strong by any food category standard."
     },
     {
-      "headline": "908 add-to-carts, only 339 checkouts",
-      "detail": "Roughly 63% of shoppers who added to cart never started checkout. Cart abandonment is the biggest leak in the funnel."
+      "headline": "Review rating dropped to 1.32 stars",
+      "detail": "Average rating across 279 new reviews this period is 1.32. This will crush conversion from local search."
     },
     {
-      "headline": "Review rating sits at 1.32 stars",
-      "detail": "Average rating across 280 reviews this period is deeply negative. This undercuts trust for every ad click landing on the site."
+      "headline": "729 purchases, 937 add-to-carts",
+      "detail": "Checkout completion is healthy. The funnel after add-to-cart is not the leak — top of funnel trust is."
     },
     {
-      "headline": "Instagram added 284 followers, 13,367 total",
-      "detail": "Follower growth is steady and reach hit 1,006 this period. Organic audience is a warm base worth re-engaging."
+      "headline": "13,372 followers, only 876 profile visits",
+      "detail": "Audience is large but barely engaged. Content is reaching feeds without pulling people to the profile."
     },
     {
-      "headline": "Zero calls, zero direction requests logged",
-      "detail": "The Hoffman Estates butcher shop profile is generating no phone or map actions. Local demand is not being captured."
+      "headline": "Zero calls, zero direction requests",
+      "detail": "Google Business Profile is generating no local actions despite the Hoffman Estates butcher shop listing."
     }
   ],
   "market_context": {
     "benchmark": {
-      "label": "Benchmark",
-      "subheader": "Food and beverage converts higher than average",
-      "body": "<cite index=\"6-3\">Food and beverage ecommerce converts at 4.9-6.2%</cite>, roughly double the overall ecommerce average. <cite index=\"7-6,7-7\">Meta food and beverage cost per click runs $0.42 to $0.52</cite>, among the lowest of any category."
+      "label": "BENCHMARK",
+      "subheader": "Food brands convert at 4.9–6.2%",
+      "body": "Food and beverage is the highest-converting ecommerce category at 4.9–6.2%, roughly double the 2.5–3% ecommerce average. Billy Doe's 5.3x return on ad spend beats the DTC Meta median of 2.7x."
     },
     "seasonal": {
-      "label": "Seasonal",
-      "subheader": "Holiday meat demand remains strong",
-      "body": "<cite index=\"14-9\">Fewer consumers are reducing meat served at holidays this year versus last.</cite> <cite index=\"14-6\">For Christmas, 48% plan to serve pork, 48% beef, and 38% turkey</cite> — a wide protein window to target."
+      "label": "SEASONAL",
+      "subheader": "Protein demand peaked in holiday weeks",
+      "body": "44% of shoppers reported eating more protein in early 2026, up from 33% in December 2025. Holiday roast demand (lamb, beef) is at its annual peak right now through New Year."
     },
     "competitor": {
-      "label": "Competitor",
-      "subheader": "Subscription boxes are the growth story",
-      "body": "<cite index=\"10-8\">Personalized subscription boxes are expected to account for roughly 25% of e-commerce meat sales.</cite> <cite index=\"18-1\">ButcherBox just launched in over 1,400 Target stores</cite>, raising the trust bar for small DTC meat brands."
+      "label": "COMPETITOR",
+      "subheader": "DTC meat shipments jumped to 25%",
+      "body": "Direct-to-consumer meat shipments surged from 9% to 25% of the category. Subscription boxes are projected at 25% of online meat sales, with retention around 74% at twelve months."
     }
   },
   "recommendations": [
     {
       "number": "01",
-      "title": "Relaunch a Christmas version of the paused campaign",
-      "detail": "The Thanksgiving ad earned about $5.49 per $1 spent. Consider cloning it with lamb, beef, and pork creative for Christmas, since 48% of households plan both proteins."
+      "title": "Launch a review recovery push this week",
+      "detail": "A 1.32 star average will erase ad gains fast. Consider emailing recent happy buyers, responding publicly to every one-star, and auditing fulfillment complaints driving the drop."
     },
     {
       "number": "02",
-      "title": "Fix the 1.32-star review problem before scaling spend",
-      "detail": "Audit recent negative reviews, respond publicly, and resolve fulfillment issues. Paid traffic to a low-rated profile wastes budget. Worth exploring a post-purchase review request flow."
+      "title": "Test a Thanksgiving-to-Christmas lamb retargeting ad",
+      "detail": "You already have a Thanksgiving lamb post and 937 add-to-carts. Worth testing a holiday roast retargeting ad to cart abandoners through December 24."
     },
     {
       "number": "03",
-      "title": "Test a cart abandonment email and retargeting sequence",
-      "detail": "908 carts produced only 339 checkouts this period. A simple abandoned-cart email plus Instagram retargeting could recover a share of the 569 lost shoppers."
+      "title": "Trial a subscription box offer",
+      "detail": "Subscription meat is projected at 25% of category sales with 74% retention. Consider testing a monthly halal box to lift repeat revenue beyond one-time orders."
     }
   ]
 }

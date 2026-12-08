@@ -1,44 +1,32 @@
 {
   "client": "vous-physique",
   "clientName": "Vous Physique",
-  "generatedAt": "2026-12-01T00:55:46.673Z",
-  "weekOf": "November 4, 2026 – December 1, 2026",
-  "verdict": "Spend collapsed to $3.85 on the latest day after averaging $13.63 — the campaign is nearly dark heading into peak season.",
-  "diagnosis": "Total 28-day spend of $2,330 on the PCOS and Postpartum campaign is trending to zero, with no lead or conversion data available to judge efficiency.",
+  "generatedAt": "2026-12-08T01:11:15.020Z",
+  "weekOf": "November 11, 2026 – December 8, 2026",
+  "verdict": "Facebook spend dropped to $3.85 on the latest day, leaving the PCOS and postpartum campaign nearly dark heading into resolution season.",
+  "diagnosis": "Total 28-day spend was $2,330 across one Facebook campaign, but daily pacing collapsed from $13.63 average to $3.85 recently, right before January demand.",
   "signals": [
     {
-      "headline": "Spend dropped 72% to $3.85 daily",
-      "detail": "Latest day spend is $3.85 versus the 28-day average of $13.63. The account is effectively pausing itself."
+      "headline": "Spend averaged $13.63 per day",
+      "detail": "Low daily pacing for a lead campaign. Meta needs volume to exit learning phase and stabilize cost per lead."
     },
     {
-      "headline": "$2,330 spent across 28 days",
-      "detail": "All budget sits inside one persona campaign. No diversification, no backup if this audience fatigues."
+      "headline": "Latest day spend fell to $3.85",
+      "detail": "That is 72% below the 28-day average. The campaign is effectively off-air entering peak fitness season."
     },
     {
-      "headline": "Zero lead or revenue data visible",
-      "detail": "Without conversion tracking or CRM data, we cannot calculate cost per lead or judge whether this spend is working."
+      "headline": "Only one active campaign running",
+      "detail": "The PCOS and postpartum persona campaign is the single lever. No backup audience or offer to fall back on."
     },
     {
-      "headline": "One campaign carries 100% of spend",
-      "detail": "The PCOS and Postpartum Persona campaign is the only active line item. Single point of failure."
+      "headline": "346,446 impressions over 28 days",
+      "detail": "Reach is there, but no lead, booking, or conversion data was shared to judge quality."
+    },
+    {
+      "headline": "Zero visibility on 4 channels",
+      "detail": "No Google Business, organic social, CRM, or top-performer data. Decisions are being made on paid data alone."
     }
   ],
-  "market_context": "{\"benchmark\": {\"label\": \"Benchmark\", \"subheader\": \"Boutique studio leads run $15 to $30\", \"body\": \"<cite index=\"3-5\">Yoga and Pilates studio leads average around $24 on Meta with an intro offer.</cite> <cite index=\"4-3\">Premium studios should target $15 to $30 per lead.</cite> Without lead data, we cannot place Vous Physique on this scale.\"}, \"seasonal\": {\"label\": \"Seasonal\", \"subheader\": \"New Year rush starts now\", \"body\": \"<cite index=\"16-3\">The industry's busiest season is December through March, fueled by New Year's resolutions.</cite> <cite index=\"19-1,19-2\">Pre-New Year campaigns should start in early December.</cite> Cutting spend now forfeits the strongest demand window.\"}, \"competitor\": {\"label\": \"Competitor\", \"subheader\": \"Studios lean on referrals and local video\", \"body\": \"<cite index=\"12-6,12-7\">Referred members retain 25-30% longer and convert at roughly 30%.</cite> <cite index=\"14-2,14-3\">Hyperlocal micro-influencers outperform national names for studio signups.</cite> Boutique rivals are stacking organic channels alongside paid.\"}}",
-  "recommendations": [
-    {
-      "number": "01",
-      "title": "Restore daily spend before New Year demand peaks",
-      "detail": "Consider returning to the $13 daily average or higher through January. December start is standard practice for capturing resolution traffic before competitors bid it up."
-    },
-    {
-      "number": "02",
-      "title": "Install lead and conversion tracking this week",
-      "detail": "Without cost per lead data, every decision is a guess. Worth confirming the Meta pixel, lead form events, and CRM sync are all firing."
-    },
-    {
-      "number": "03",
-      "title": "Test a second campaign alongside the persona angle",
-      "detail": "One campaign is fragile. Consider testing a general intro-offer campaign or a referral-driven creative so results do not hinge on a single audience."
-    }
-  ]
+  "market_context": "{\"benchmark\": {\"label\": \"BENCHMARK\", \"subheader\": \"Boutique studio lead costs run $15 to $30\", \"body\": \"<cite index=\"5-5\">Optimized general fitness campaigns run $15 to $22 per lead, and personal training or boutique studios run $32 to $52</cite>. <cite index=\"9-7\">Fitness averages $29.70 per lead on Meta</cite>.\"}, \"seasonal\": {\"label\": \"SEASONAL\", \"subheader\": \"January is peak signup season\", \"body\": \"<cite index=\"19-7,19-8,19-9\">New Year is the busiest season for gym signups; start marketing in early December and allocate 30 to 40% of annual spend</cite>. Pulling back now misses the window.\"}, \"competitor\": {\"label\": \"COMPETITOR\", \"subheader\": \"Rivals launch named resolution campaigns now\", \"body\": \"<cite index=\"16-4,16-5\">Late December is peak opportunity, and boutique studios are launching named, integrated campaigns to motivate consumers and differentiate</cite>. <cite index=\"11-10,11-11\">Value-led offers like free trial classes beat discounts</cite>.\"}}",
+  "recommendations": "[{\"number\": \"01\", \"title\": \"Restore daily spend before January demand peaks\", \"detail\": \"Consider returning pacing to at least the $13 daily average, or higher. <cite index=\"19-7,19-8\">New Year is the busiest signup season and marketing should start in early December</cite>.\"}, {\"number\": \"02\", \"title\": \"Test a second audience alongside PCOS and postpartum\", \"detail\": \"One campaign is a single point of failure. Worth testing a broader local women audience or a referral-style offer to diversify lead sources.\"}, {\"number\": \"03\", \"title\": \"Share lead and booking data to judge true efficiency\", \"detail\": \"Spend alone cannot tell us if $2,330 produced results. Consider connecting CRM or lead form data so cost per lead and show-up rate are visible.\"}]"
 }

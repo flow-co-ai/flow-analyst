@@ -1,64 +1,32 @@
 {
   "client": "hvac",
   "clientName": "HVAC",
-  "generatedAt": "2026-12-01T00:54:30.167Z",
-  "weekOf": "November 4, 2026 – December 1, 2026",
-  "verdict": "Lead cost of $110 sits in line with industry, but Instagram engagement and call volume are thin.",
-  "diagnosis": "You spent $14,089 and generated 128 leads this period at $110 each, close to the $104 blended Google Ads benchmark for heating and cooling.",
+  "generatedAt": "2026-12-08T01:10:15.662Z",
+  "weekOf": "November 11, 2026 – December 8, 2026",
+  "verdict": "Winter heating campaign is delivering leads at roughly $113 each — in line with industry norms but with real room to tighten.",
+  "diagnosis": "You spent $14,862 to generate 131 leads this period, a cost per lead near the $104 blended benchmark for paid search in your trade.",
   "signals": [
     {
-      "headline": "128 leads at $110 each",
-      "detail": "Cost per lead lands near industry norms for paid search. Volume is steady for a 28-day heating push."
+      "headline": "131 leads from $14,862 spend",
+      "detail": "Winter heating campaign is producing steady volume. Average cost per lead sits around $113 for the 28-day window."
     },
     {
-      "headline": "9 new 5-star reviews added",
-      "detail": "Review flow is healthy and the 5.0 average holds across 453 total reviews. This directly lifts map pack rankings."
+      "headline": "128 phone calls from Google profile",
+      "detail": "Your Google Business listing drove 128 direct calls and 352 direction requests. This is your cheapest channel by far."
     },
     {
-      "headline": "Only 120 call clicks this period",
-      "detail": "Google Business Profile drove about 4 calls per day. Low for a heating contractor during peak furnace season."
+      "headline": "10 new 5-star reviews this period",
+      "detail": "Reputation is accelerating. A perfect 5.0 average across 486 reviews strengthens both local ranking and paid conversion."
     },
     {
-      "headline": "Instagram click rate at 0.04%",
-      "detail": "Engagement on the Black Friday video campaign is weak. Creative or audience targeting is not landing with local homeowners."
+      "headline": "4,283 ad clicks, 1,775 to site",
+      "detail": "Roughly 41% of clicks reach the website. The gap suggests some ad engagement is not translating into real site visits."
     },
     {
-      "headline": "305 direction requests logged",
-      "detail": "Map-driven interest is solid and suggests the profile is surfacing well in local searches around Burr Ridge."
+      "headline": "225 new Instagram follows",
+      "detail": "Organic social is growing modestly. Reach of 14,885 is healthy for a local service brand this size."
     }
   ],
-  "market_context": {
-    "benchmark": {
-      "label": "BENCHMARK",
-      "subheader": "Heating lead costs this winter",
-      "body": "Blended Google Ads cost per lead for heating and cooling averages <cite index=\"4-1,4-2\">$104, with branded search at $34 and non-branded at $149</cite>. Your $110 is on target."
-    },
-    "seasonal": {
-      "label": "SEASONAL",
-      "subheader": "Furnace repair season is live",
-      "body": "<cite index=\"9-8\">Heating repair leads average $144 with a 38% booking rate</cite>, with winter no-heat spikes driving demand. November is prime for furnace replacement offers."
-    },
-    "competitor": {
-      "label": "COMPETITOR",
-      "subheader": "Rivals leaning into Local Services Ads",
-      "body": "<cite index=\"20-8\">Local Services Ads for heating and cooling average $51 per lead</cite>, roughly half what you're paying. Competitors using them get Google-guaranteed placement above search."
-    }
-  },
-  "recommendations": [
-    {
-      "number": "01",
-      "title": "Test Google Local Services Ads for heating calls",
-      "detail": "Competitors pay around $51 per lead through this channel versus your $110. Worth exploring to cut lead cost and lock in the Google Guaranteed badge."
-    },
-    {
-      "number": "02",
-      "title": "Rework the Instagram Black Friday creative",
-      "detail": "Click rate at 0.04% signals the video is not landing. Consider testing a shorter hook, a clear price anchor, or a local testimonial."
-    },
-    {
-      "number": "03",
-      "title": "Push a December furnace tune-up post weekly",
-      "detail": "You added 9 five-star reviews but only 120 call clicks. A weekly Google Business Profile post with a seasonal offer could lift call volume."
-    }
-  ]
+  "market_context": "{\"benchmark\": {\"label\": \"Benchmark\", \"subheader\": \"Your cost per lead is near the industry middle\", \"body\": \"A January 2026 SearchLight study of 816 contractors pegged <cite index=\"7-7\">blended Google Ads cost per lead at $104</cite>, with <cite index=\"7-8\">non-branded search at $149 and Performance Max at $72</cite>. Your $113 fits that range.\"}, \"seasonal\": {\"label\": \"Seasonal\", \"subheader\": \"Heating repair demand peaks right now\", \"body\": \"Furnace repair leads typically run <cite index=\"10-8\">around $144 with a 38% book rate during winter no-heat and October reactivation spikes</cite>. Cold-snap urgency is your friend through February.\"}, \"competitor\": {\"label\": \"Competitor\", \"subheader\": \"Local Services Ads beat search on price\", \"body\": \"HVAC contractors using Google Local Services Ads averaged <cite index=\"2-1\">$51 per lead with a 44% book rate and $2,110 average ticket</cite>. That is less than half what you pay through Meta right now.\"}}",
+  "recommendations": "[{\"number\": \"1\", \"title\": \"Test Google Local Services Ads for heating calls\", \"detail\": \"HVAC contractors on this channel pay roughly $51 per lead versus your $113. You only pay for qualified calls, and the Google Guaranteed badge builds trust.\"}, {\"number\": \"2\", \"title\": \"Fix the gap between ad clicks and site visits\", \"detail\": \"About 2,500 clicks did not reach your website this period. Worth auditing the landing page load speed and the Instagram link path.\"}, {\"number\": \"3\", \"title\": \"Answer every call during business hours\", \"detail\": \"<cite index=\"12-7\">37% of inbound calls to home services go unanswered</cite>, and <cite index=\"20-5\">responding within 60 seconds can lift conversions sharply</cite>. Confirm phone coverage during cold snaps.\"}]"
 }

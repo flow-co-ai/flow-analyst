@@ -1,64 +1,31 @@
 {
   "client": "jcl",
   "clientName": "Justice Consumer Law",
-  "generatedAt": "2026-12-01T00:54:56.163Z",
-  "weekOf": "November 4, 2026 – December 1, 2026",
-  "verdict": "Lead volume is strong at roughly $20 per lead, but you have no view into which leads become clients.",
-  "diagnosis": "Instagram ads delivered 746 leads this period at about $20.50 each — below the legal Meta benchmark — yet pipeline data is missing.",
+  "generatedAt": "2026-12-08T01:10:31.015Z",
+  "weekOf": "November 11, 2026 – December 8, 2026",
+  "verdict": "Instagram leads are coming in cheap this period, but intake tracking gaps hide whether they turn into signed cases.",
+  "diagnosis": "You generated 711 leads at roughly $22 each on Instagram this period — well under legal-industry norms — but no pipeline data confirms case conversion.",
   "signals": [
     {
-      "headline": "746 leads at $20.50 each",
-      "detail": "Spend of $15,307 produced 746 form leads this period. Cost per lead sits under the $21 Meta legal benchmark."
+      "headline": "711 Instagram leads this period",
+      "detail": "The August Re-Launch campaign produced steady lead volume from the Kinetic Text ad set, your clear workhorse right now."
     },
     {
-      "headline": "4,248 landing page views, $3.84 each",
-      "detail": "Traffic quality looks healthy. The gap between page views and leads suggests the form itself is doing most of the filtering."
+      "headline": "Cost per lead near $22",
+      "detail": "Spend of $15,814 against 711 pixel leads keeps you far below typical legal Facebook costs. Efficiency is the headline win."
     },
     {
-      "headline": "327 phone calls from Google profile",
-      "detail": "Local presence is pulling its weight. Calls plus 111 direction requests show steady Orland Park demand this period."
+      "headline": "86 Google reviews, 4.9 stars",
+      "detail": "Local reputation is a genuine asset. Two new five-star reviews landed this period, including one from Tom Gronski."
     },
     {
-      "headline": "85 new reviews, 4.9 star average",
-      "detail": "Review velocity is excellent and ratings are near perfect. This is a real competitive moat in consumer law."
+      "headline": "348 call clicks from Google",
+      "detail": "Phone demand from the Business Profile outpaces direction requests nearly 3-to-1. Call handling is where leads convert or die."
     },
     {
-      "headline": "Zero pipeline data this period",
-      "detail": "No CRM numbers came through. Without lead-to-client conversion, true cost per signed case is unknown."
+      "headline": "Zero CRM pipeline data loaded",
+      "detail": "No signed-case or qualified-lead numbers are flowing in. You cannot yet prove which ads produce paying clients."
     }
   ],
-  "market_context": {
-    "benchmark": {
-      "label": "Benchmark",
-      "subheader": "Meta legal cost per lead near $21",
-      "body": "Facebook and Instagram ads for law firms run roughly $21 per lead in 2026, with conversion rates near 10%. Your $20.50 result lands right on target for the channel."
-    },
-    "seasonal": {
-      "label": "Seasonal",
-      "subheader": "Debt stress peaks late Q4",
-      "body": "November and December bring holiday spending and year-end collection pushes. Consumer debt inquiries typically climb through December, making the current flight well-timed for debt harassment messaging."
-    },
-    "competitor": {
-      "label": "Competitor",
-      "subheader": "Video beats static for legal leads",
-      "body": "Legal video ads on Meta produce click-through rates of 1.94% to 3%, well above static formats. Your kinetic text video approach matches what is working category-wide right now."
-    }
-  },
-  "recommendations": [
-    {
-      "number": "01",
-      "title": "Connect the intake system to close the reporting gap",
-      "detail": "Consider wiring your CRM into reporting so lead-to-client conversion is visible. Legal firms average 14% — without this number, you cannot judge true ad value."
-    },
-    {
-      "number": "02",
-      "title": "Test a qualifying question on the lead form",
-      "detail": "Worth exploring one filter question (debt amount, state) to raise lead quality. Volume may dip but signed-case rate typically improves meaningfully."
-    },
-    {
-      "number": "03",
-      "title": "Push review request cadence while momentum is high",
-      "detail": "85 reviews this period at 4.9 stars is a real asset. Consider a simple post-call text ask to keep velocity through Q1."
-    }
-  ]
+  "market_context": "[object Object]"
 }
