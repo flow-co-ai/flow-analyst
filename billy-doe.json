@@ -1,64 +1,64 @@
 {
   "client": "billy-doe",
   "clientName": "Billy Doe Meats",
-  "generatedAt": "2026-12-08T01:09:50.786Z",
-  "weekOf": "November 11, 2026 – December 8, 2026",
-  "verdict": "Paid sales are working but the Google review score collapsed to 1.32 stars this period — fix trust before scaling spend.",
-  "diagnosis": "Instagram ads returned roughly $5.34 per dollar spent ($45,050 from $8,426), yet a 1.32 average review rating is now undermining every click you buy.",
+  "generatedAt": "2026-12-15T09:23:27.569Z",
+  "weekOf": "November 18, 2026 – December 15, 2026",
+  "verdict": "Retargeting is profitable but tiny — spend is too low to matter during peak holiday meat-buying weeks.",
+  "diagnosis": "Instagram retargeting returned roughly $20 per dollar spent on $8,884 spend, generating 738 purchases worth $46,778 — strong efficiency, limited scale.",
   "signals": [
     {
-      "headline": "Return on ad spend hit 5.3x",
-      "detail": "Instagram drove $45,050 in purchases on $8,426 spend. Strong by any food category standard."
+      "headline": "Return on ad spend hit 20x",
+      "detail": "Retargeting drove $46,778 in purchase value from $8,884 spend this period. Scale is the only ceiling."
     },
     {
-      "headline": "Review rating dropped to 1.32 stars",
-      "detail": "Average rating across 279 new reviews this period is 1.32. This will crush conversion from local search."
+      "headline": "738 purchases, 1,065 adds to cart",
+      "detail": "Roughly 69% of cart adds became purchases — a healthy checkout funnel for a holiday meat buyer."
     },
     {
-      "headline": "729 purchases, 937 add-to-carts",
-      "detail": "Checkout completion is healthy. The funnel after add-to-cart is not the leak — top of funnel trust is."
+      "headline": "Cost per purchase around $12",
+      "detail": "Well below typical direct-to-consumer meat acquisition costs. Signals headroom to push more budget into this campaign."
     },
     {
-      "headline": "13,372 followers, only 876 profile visits",
-      "detail": "Audience is large but barely engaged. Content is reaching feeds without pulling people to the profile."
+      "headline": "294 new reviews, 4.6 average rating",
+      "detail": "Review volume is building local trust. Keep responding to reviews to protect the Google Business Profile ranking."
     },
     {
-      "headline": "Zero calls, zero direction requests",
-      "detail": "Google Business Profile is generating no local actions despite the Hoffman Estates butcher shop listing."
+      "headline": "Instagram followers grew by 308",
+      "detail": "Organic growth is steady but modest against 13,377 base. Thanksgiving lamb post drove useful engagement."
     }
   ],
   "market_context": {
     "benchmark": {
       "label": "BENCHMARK",
-      "subheader": "Food brands convert at 4.9–6.2%",
-      "body": "Food and beverage is the highest-converting ecommerce category at 4.9–6.2%, roughly double the 2.5–3% ecommerce average. Billy Doe's 5.3x return on ad spend beats the DTC Meta median of 2.7x."
+      "subheader": "Food brands convert above most categories",
+      "body": "Food and beverage ecommerce converts at roughly 4.9–6.2%, nearly double the direct-to-consumer median of 1.05–2.12%. Your retargeting funnel is tracking at the healthy end of that range."
     },
     "seasonal": {
       "label": "SEASONAL",
-      "subheader": "Protein demand peaked in holiday weeks",
-      "body": "44% of shoppers reported eating more protein in early 2026, up from 33% in December 2025. Holiday roast demand (lamb, beef) is at its annual peak right now through New Year."
+      "subheader": "Holiday meat demand peaks now",
+      "body": "Prime rib interest grew 6% and premium holiday food interest grew 20% this season. Choice beef cutouts are rising for one to two more weeks before post-holiday decline."
     },
     "competitor": {
       "label": "COMPETITOR",
-      "subheader": "DTC meat shipments jumped to 25%",
-      "body": "Direct-to-consumer meat shipments surged from 9% to 25% of the category. Subscription boxes are projected at 25% of online meat sales, with retention around 74% at twelve months."
+      "subheader": "ButcherBox expanded into Target retail",
+      "body": "The largest direct-to-consumer meat brand is pushing into 1,400 Target stores. Small butchers compete on local sourcing, quality, and same-week delivery — your Hoffman Estates radius story."
     }
   },
   "recommendations": [
     {
       "number": "01",
-      "title": "Launch a review recovery push this week",
-      "detail": "A 1.32 star average will erase ad gains fast. Consider emailing recent happy buyers, responding publicly to every one-star, and auditing fulfillment complaints driving the drop."
+      "title": "Push more budget into the retargeting campaign this week",
+      "detail": "Consider doubling spend on General Retargeting while return on ad spend sits at 20x. Holiday beef demand ends within two weeks per analyst forecasts."
     },
     {
       "number": "02",
-      "title": "Test a Thanksgiving-to-Christmas lamb retargeting ad",
-      "detail": "You already have a Thanksgiving lamb post and 937 add-to-carts. Worth testing a holiday roast retargeting ad to cart abandoners through December 24."
+      "title": "Test a prospecting campaign to feed the retargeting pool",
+      "detail": "Retargeting works but reach was only 434,656. Worth exploring a cold prospecting campaign focused on local Hoffman Estates buyers and premium holiday roasts."
     },
     {
       "number": "03",
-      "title": "Trial a subscription box offer",
-      "detail": "Subscription meat is projected at 25% of category sales with 74% retention. Consider testing a monthly halal box to lift repeat revenue beyond one-time orders."
+      "title": "Lean into prime rib and holiday roast content",
+      "detail": "Prime rib interest grew 6% this season. Test Instagram and Google Business posts featuring bone-in roasts with order-by-date urgency before Christmas cutoff."
     }
   ]
 }

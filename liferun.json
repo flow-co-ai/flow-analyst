@@ -1,64 +1,48 @@
 {
   "client": "liferun",
   "clientName": "Liferun",
-  "generatedAt": "2026-12-08T01:10:53.652Z",
-  "weekOf": "November 11, 2026 – December 8, 2026",
-  "verdict": "Spend is producing revenue but leads have collapsed to just 2 this period — the funnel is broken upstream.",
-  "diagnosis": "$7,220 in spend generated only 2 leads and 9 purchases worth $5,897, with the main search campaign paused.",
+  "generatedAt": "2026-12-15T09:24:40.791Z",
+  "weekOf": "November 18, 2026 – December 15, 2026",
+  "verdict": "Spend is producing sales but lead capture is broken — only 2 leads this period against $7,221 in spend.",
+  "diagnosis": "Purchases are strong at a 5x return on ad spend, but the main search campaign is paused and lead forms are barely converting.",
   "signals": [
     {
-      "headline": "Only 2 leads from $7,220 spend",
-      "detail": "Cost per lead sits around $12 on paper, but total lead volume is near zero this period."
+      "headline": "Only 2 leads from $7,221 spend",
+      "detail": "Cost per lead landed near $12 on paper, but just 2 total leads is too thin to call a trend."
     },
     {
-      "headline": "9 purchases returned $5,897 revenue",
-      "detail": "Return on ad spend is roughly 5x, meaning the sales that did happen were highly profitable."
+      "headline": "Return on ad spend hit 5x",
+      "detail": "Nine purchases drove $5,897 in revenue against spend. Buyer intent is real when ads actually run."
     },
     {
       "headline": "Main calls campaign is paused",
-      "detail": "The 'Search Campaign - Calls' is turned off, likely why lead flow dried up against strong purchase economics."
+      "detail": "The BWS Search Calls campaign sits paused. That is likely why impressions and clicks collapsed to near zero recently."
     },
     {
-      "headline": "1 phone call from Business Profile",
-      "detail": "Only one call click in 28 days despite 252 direction requests — phone intent is not converting."
+      "headline": "Only 1 call click in 28 days",
+      "detail": "Google Business Profile drove 252 direction requests but a single call. Phone is the main conversion path for this category."
     },
     {
-      "headline": "Click-through rate near 0.08",
-      "detail": "Ads are being shown but rarely clicked, suggesting creative or keyword relevance has drifted."
+      "headline": "139 landing page views, 24 add-to-carts",
+      "detail": "Roughly 17% of page views added to cart. Checkout is working — the gap is upstream traffic volume."
     }
   ],
-  "market_context": {
-    "benchmark": {
-      "label": "BENCHMARK",
-      "subheader": "Healthcare cost per lead sits $40–$125",
-      "body": "Healthcare Google Ads average $40 to $125 per lead in 2026, with conversion rates between 8% and 12%. Your 2-lead total is well below what this spend should produce."
-    },
-    "seasonal": {
-      "label": "SEASONAL",
-      "subheader": "December is peak senior safety shopping",
-      "body": "Holidays drive adult children to buy medical alerts for aging parents. Pausing search campaigns in mid-November gave up the strongest buying window of the year."
-    },
-    "competitor": {
-      "label": "COMPETITOR",
-      "subheader": "Life Alert, Bay Alarm, MobileHelp dominate",
-      "body": "Competitors advertise $20–$45 monthly plans aggressively on 'life alert' keywords. Monthly subscription pricing is the primary battleground, and brand searches favor incumbents like Life Alert."
-    }
-  },
+  "market_context": "{\"benchmark\":{\"label\":\"BENCHMARK\",\"subheader\":\"Category cost per lead sits near $125\",\"body\":\"<cite index=\"6-3\">Medical equipment Google Ads average $125.50 cost per lead at a 3.1% conversion rate.</cite> Liferun's reported $12 cost per lead looks strong but rests on only 2 leads.\"},\"seasonal\":{\"label\":\"SEASONAL\",\"subheader\":\"December is peak gifting for senior safety\",\"body\":\"Adult children buy medical alert devices for aging parents during the holidays. Pausing the main search campaign in mid-December means missing the highest-intent window of the year.\"},\"competitor\":{\"label\":\"COMPETITOR\",\"subheader\":\"Bay Alarm and Medical Guardian dominate\",\"body\":\"<cite index=\"4-4,4-5\">Bay Alarm Medical leads value comparisons at $27.95 a month, while Medical Guardian leads on response speed.</cite> Life Alert — Liferun's keyword target — is priced far above the field.\"}}",
   "recommendations": [
     {
       "number": "01",
-      "title": "Consider reactivating the paused search calls campaign",
-      "detail": "The paused campaign targets 'life alert' intent during peak December buying season. Worth turning back on and watching cost per lead closely for two weeks."
+      "title": "Reactivate the paused Search Calls campaign",
+      "detail": "The BWS Search Calls campaign is paused during peak gifting season. Consider turning it back on with a capped daily budget to test December demand before January."
     },
     {
       "number": "02",
-      "title": "Test a landing page built for phone calls",
-      "detail": "With only 1 call click despite senior-focused traffic, a page with a large click-to-call button and trust signals could lift call volume quickly."
+      "title": "Fix the call tracking on Google Business Profile",
+      "detail": "Only 1 call click against 252 direction requests suggests tracking or phone prominence issues. Worth auditing the listing's call button and primary phone display."
     },
     {
       "number": "03",
-      "title": "Explore doubling down on purchase-intent keywords",
-      "detail": "Purchases returned roughly 5x the ad spend. Worth shifting budget toward keywords tied to buying, not browsing, to protect that return."
+      "title": "Double down on purchase-driving creative",
+      "detail": "The asian_young retargeting ad delivered a 5x return. Test expanding this creative concept to cold audiences and other demographic variants."
     }
   ]
 }

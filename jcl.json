@@ -1,31 +1,64 @@
 {
   "client": "jcl",
   "clientName": "Justice Consumer Law",
-  "generatedAt": "2026-12-08T01:10:31.015Z",
-  "weekOf": "November 11, 2026 – December 8, 2026",
-  "verdict": "Instagram leads are coming in cheap this period, but intake tracking gaps hide whether they turn into signed cases.",
-  "diagnosis": "You generated 711 leads at roughly $22 each on Instagram this period — well under legal-industry norms — but no pipeline data confirms case conversion.",
+  "generatedAt": "2026-12-15T09:24:19.025Z",
+  "weekOf": "November 18, 2026 – December 15, 2026",
+  "verdict": "Instagram lead engine is beating legal benchmarks at roughly $20 per lead — keep feeding it.",
+  "diagnosis": "796 leads at $16,227 spend works out to about $20 per lead this period, well under the $104 legal Meta benchmark.",
   "signals": [
     {
-      "headline": "711 Instagram leads this period",
-      "detail": "The August Re-Launch campaign produced steady lead volume from the Kinetic Text ad set, your clear workhorse right now."
+      "headline": "796 leads generated this period",
+      "detail": "Instagram lead ads delivered strong volume. The Kinetic Text video and debt-signs creative are carrying the account."
     },
     {
-      "headline": "Cost per lead near $22",
-      "detail": "Spend of $15,814 against 711 pixel leads keeps you far below typical legal Facebook costs. Efficiency is the headline win."
+      "headline": "Cost per lead near $20",
+      "detail": "Spend of $16,227 against 796 leads lands around $20 each. Meaningfully below legal category norms on Meta."
     },
     {
-      "headline": "86 Google reviews, 4.9 stars",
-      "detail": "Local reputation is a genuine asset. Two new five-star reviews landed this period, including one from Tom Gronski."
+      "headline": "728 pixel-verified leads confirm tracking",
+      "detail": "Pixel leads nearly match in-platform leads. Attribution is clean enough to scale budget with confidence."
     },
     {
-      "headline": "348 call clicks from Google",
-      "detail": "Phone demand from the Business Profile outpaces direction requests nearly 3-to-1. Call handling is where leads convert or die."
+      "headline": "4.92-star rating across 87 reviews",
+      "detail": "Review velocity is healthy with 2 new five-star reviews. Local trust signal is a competitive advantage."
     },
     {
-      "headline": "Zero CRM pipeline data loaded",
-      "detail": "No signed-case or qualified-lead numbers are flowing in. You cannot yet prove which ads produce paying clients."
+      "headline": "370 calls from Google Business Profile",
+      "detail": "Local profile is driving meaningful phone volume alongside 120 direction requests. Free channel punching above its weight."
     }
   ],
-  "market_context": "[object Object]"
+  "market_context": {
+    "benchmark": {
+      "label": "BENCHMARK",
+      "subheader": "Legal Meta leads average $104",
+      "body": "Industry reports place the average cost per Facebook or Instagram lead for law firms around $104, versus roughly $22 across all industries. Google Ads legal leads average $131."
+    },
+    "seasonal": {
+      "label": "SEASONAL",
+      "subheader": "Debt stress peaks late Q4",
+      "body": "Holiday spending and year-end collections activity push debt-harassment searches higher in November and December. Current creative aligns with this seasonal intent window."
+    },
+    "competitor": {
+      "label": "COMPETITOR",
+      "subheader": "Firms shifting spend to Meta",
+      "body": "Consumer law competitors are moving budget from Google search, where legal clicks run $9-plus, toward Meta lead forms where cost per lead can be 5x lower at the top of funnel."
+    }
+  },
+  "recommendations": [
+    {
+      "number": "01",
+      "title": "Scale budget behind the Kinetic Text debt-signs video",
+      "detail": "The winning ad is clearing leads at roughly $20. Consider a 20-30% budget lift on that ad set and monitor cost per lead weekly."
+    },
+    {
+      "number": "02",
+      "title": "Build a CRM pipeline view to track lead-to-client rate",
+      "detail": "No pipeline data was available this period. Worth connecting intake outcomes so cost per signed client, not cost per lead, guides decisions."
+    },
+    {
+      "number": "03",
+      "title": "Test two new creative variants to hedge fatigue",
+      "detail": "One creative is carrying the account. Consider testing a testimonial cut and a settlement-amount hook to protect against frequency fatigue."
+    }
+  ]
 }

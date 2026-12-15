@@ -1,32 +1,64 @@
 {
   "client": "hvac",
   "clientName": "HVAC",
-  "generatedAt": "2026-12-08T01:10:15.662Z",
-  "weekOf": "November 11, 2026 – December 8, 2026",
-  "verdict": "Winter heating campaign is delivering leads at roughly $113 each — in line with industry norms but with real room to tighten.",
-  "diagnosis": "You spent $14,862 to generate 131 leads this period, a cost per lead near the $104 blended benchmark for paid search in your trade.",
+  "generatedAt": "2026-12-15T09:23:54.215Z",
+  "weekOf": "November 18, 2026 – December 15, 2026",
+  "verdict": "Paid leads are flowing at industry cost, but Instagram and website calls are underperforming the season.",
+  "diagnosis": "You spent $15,423 for 131 leads this period — about $118 per lead, in line with HVAC norms but with weak social follow-through.",
   "signals": [
     {
-      "headline": "131 leads from $14,862 spend",
-      "detail": "Winter heating campaign is producing steady volume. Average cost per lead sits around $113 for the 28-day window."
+      "headline": "131 paid leads at $118 each",
+      "detail": "Cost per lead sits inside the typical HVAC paid range. Volume is healthy for a 28-day winter window."
     },
     {
-      "headline": "128 phone calls from Google profile",
-      "detail": "Your Google Business listing drove 128 direct calls and 352 direction requests. This is your cheapest channel by far."
+      "headline": "477 reviews averaging 5 stars",
+      "detail": "Your Google profile is a major asset. Reviewers mention professionalism by name, which converts shoppers browsing competitors."
     },
     {
-      "headline": "10 new 5-star reviews this period",
-      "detail": "Reputation is accelerating. A perfect 5.0 average across 486 reviews strengthens both local ranking and paid conversion."
+      "headline": "136 call clicks from Google profile",
+      "detail": "Direct calls from Google outpaced website clicks. The profile is doing more selling than your paid funnel right now."
     },
     {
-      "headline": "4,283 ad clicks, 1,775 to site",
-      "detail": "Roughly 41% of clicks reach the website. The gap suggests some ad engagement is not translating into real site visits."
+      "headline": "Only 45 Instagram profile visits",
+      "detail": "Instagram reached 16,239 people but drove almost no profile taps. The content is not prompting action."
     },
     {
-      "headline": "225 new Instagram follows",
-      "detail": "Organic social is growing modestly. Reach of 14,885 is healthy for a local service brand this size."
+      "headline": "221 website clicks in 28 days",
+      "detail": "Website traffic from your profile is thin given 275,000 profile views. The call button is winning, the site is not."
     }
   ],
-  "market_context": "{\"benchmark\": {\"label\": \"Benchmark\", \"subheader\": \"Your cost per lead is near the industry middle\", \"body\": \"A January 2026 SearchLight study of 816 contractors pegged <cite index=\"7-7\">blended Google Ads cost per lead at $104</cite>, with <cite index=\"7-8\">non-branded search at $149 and Performance Max at $72</cite>. Your $113 fits that range.\"}, \"seasonal\": {\"label\": \"Seasonal\", \"subheader\": \"Heating repair demand peaks right now\", \"body\": \"Furnace repair leads typically run <cite index=\"10-8\">around $144 with a 38% book rate during winter no-heat and October reactivation spikes</cite>. Cold-snap urgency is your friend through February.\"}, \"competitor\": {\"label\": \"Competitor\", \"subheader\": \"Local Services Ads beat search on price\", \"body\": \"HVAC contractors using Google Local Services Ads averaged <cite index=\"2-1\">$51 per lead with a 44% book rate and $2,110 average ticket</cite>. That is less than half what you pay through Meta right now.\"}}",
-  "recommendations": "[{\"number\": \"1\", \"title\": \"Test Google Local Services Ads for heating calls\", \"detail\": \"HVAC contractors on this channel pay roughly $51 per lead versus your $113. You only pay for qualified calls, and the Google Guaranteed badge builds trust.\"}, {\"number\": \"2\", \"title\": \"Fix the gap between ad clicks and site visits\", \"detail\": \"About 2,500 clicks did not reach your website this period. Worth auditing the landing page load speed and the Instagram link path.\"}, {\"number\": \"3\", \"title\": \"Answer every call during business hours\", \"detail\": \"<cite index=\"12-7\">37% of inbound calls to home services go unanswered</cite>, and <cite index=\"20-5\">responding within 60 seconds can lift conversions sharply</cite>. Confirm phone coverage during cold snaps.\"}]"
+  "market_context": {
+    "benchmark": {
+      "label": "BENCHMARK",
+      "subheader": "HVAC paid leads run $93 to $129",
+      "body": "LocaliQ's 2026 data puts heating and furnace leads at $129 and AC leads at $128. Your $118 per lead this period lands squarely in the normal band for the trade."
+    },
+    "seasonal": {
+      "label": "SEASONAL",
+      "subheader": "Winter heating demand peaks now",
+      "body": "December is peak furnace repair and replacement season in Chicagoland. Emergency heating searches spike after cold snaps, and competitors bid up clicks through January."
+    },
+    "competitor": {
+      "label": "COMPETITOR",
+      "subheader": "Local Services Ads average $51 per lead",
+      "body": "SearchLight's 2026 data shows HVAC contractors on Google Local Services Ads pay about $51 per lead at a 44% booking rate. Competitors using that channel pay less than you do."
+    }
+  },
+  "recommendations": [
+    {
+      "number": "01",
+      "title": "Test Google Local Services Ads alongside current campaign",
+      "detail": "Competitors on Local Services Ads pay roughly $51 per lead versus your $118. Worth piloting a small monthly budget to compare booked-job cost directly."
+    },
+    {
+      "number": "02",
+      "title": "Rework Instagram call-to-action for calls, not follows",
+      "detail": "16,239 people saw your content but only 45 visited the profile. Consider swapping educational posts for short videos ending with the phone number on screen."
+    },
+    {
+      "number": "03",
+      "title": "Push recent 5-star reviews into ad creative",
+      "detail": "You earned 8 new 5-star reviews this period. Test using reviewer quotes in static ads — social proof lowers cost per lead for high-consideration trades."
+    }
+  ]
 }
